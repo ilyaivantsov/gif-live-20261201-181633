@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GIF голосом</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <img id="gif" src="/media/cat.gif" alt="Кот моргает">
+    <div class="transcript-box">
+      <form>
+        <input id="phrase" aria-label="Фраза для поиска GIF" placeholder="Введите фразу и нажмите Enter" autocomplete="off" required>
+        <button id="mic" type="button" hidden>Микрофон</button>
+      </form>
+      <p role="status" id="status"></p>
+      <a id="source" hidden>Источник GIF</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+services:
+  web:
+    image: ${GIF_WEB_IMAGE:-gif-live-web:local}
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on: [api]
+  api:
+    image: ${GIF_API_IMAGE:-gif-live-api:local}
+    environment:
+      GIF_PROVIDER: catalog

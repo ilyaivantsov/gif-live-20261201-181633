@@ -1,0 +1,11 @@
+services:
+  api:
+    environment:
+      GIF_PROVIDER: live
+      GIF_API_KEY_FILE: /run/secrets/gif_api_key
+    secrets:
+      - gif_api_key
+
+secrets:
+  gif_api_key:
+    file: ./gif-api-key.txt
