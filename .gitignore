@@ -1,0 +1,5 @@
+.vscode/
+node_modules/
+dist/
+gif-api-key.txt
+.DS_Store
