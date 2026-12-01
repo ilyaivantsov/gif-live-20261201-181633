@@ -2,7 +2,7 @@ import type { GifProvider } from '../core/contract.ts';
 
 const entries = [
   { words: ['кот', 'кошка', 'cat'], url: '/media/cat.gif', title: 'Кот моргает' },
-  { words: ['лиса', 'fox'], url: '/media/fox.gif', title: 'Лиса шевелит ушами' },
+  { words: ['лиса', 'fox', "рыжая лиса"], url: '/media/fox.gif', title: 'Лиса шевелит ушами' },
 ];
 
 export const catalog: GifProvider = async (query) => {
